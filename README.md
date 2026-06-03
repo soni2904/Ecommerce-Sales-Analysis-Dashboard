@@ -3,9 +3,9 @@ Interactive Retail Sales Analytics Dashboard built using Power BI, DAX, and Exce
 <br>
 Author - Shraddha Soni
 
-# 📊 Retail Sales Analytics Dashboard | Power BI
+# 📊 Ecommerce-Sales-Analysis-Dashboard | Power BI
 
-## 📌 Project Overview
+##  Project Overview
 
 This project is an interactive Retail Sales Analytics Dashboard built using Microsoft Power BI. The dashboard provides insights into sales performance, profit trends, product categories, customer behavior, and regional performance.
 
@@ -13,72 +13,72 @@ The objective of this project is to transform raw sales data into meaningful bus
 
 ---
 
-## 🎯 Business Objectives
+##  Business Objectives
 
-- Monitor overall sales performance
-- Analyze profit and revenue trends
-- Identify top-performing products
-- Track category-wise sales contribution
-- Compare regional performance
-- Enable data-driven business decisions
-
----
-
-## 🛠️ Tools & Technologies Used
-
-- Microsoft Power BI
-- Power Query
-- DAX (Data Analysis Expressions)
-- Microsoft Excel
-- Data Visualization
+1) Monitor overall sales performance
+2) Analyze profit and revenue trends
+3) Identify top-performing products
+4) Track category-wise sales contribution
+5) Compare regional performance
+6) Enable data-driven business decisions
 
 ---
 
-## 📈 Dashboard Features
+##  Tools & Technologies Used
+
+1) Microsoft Power BI
+2) Power Query
+3) DAX (Data Analysis Expressions)
+4) Microsoft Excel
+5) Data Visualization
+
+---
+
+##  Dashboard Features
 
 ### Executive KPIs
-- Total Sales
-- Total Profit
-- Total Quantity Sold
-- Total Orders
+1) Total Sales
+2) Total Profit
+3) Total Quantity Sold
+4) Total Orders
 
 ### Sales Analysis
-- Monthly Sales Trend
-- Sales by Category
-- Sales by Sub-Category
+1) Monthly Sales Trend
+2) Sales by Category
+3) Sales by Sub-Category
 
 ### Profit Analysis
-- Profit Contribution
-- Profit Trend Analysis
+1) Profit Contribution
+2) Profit Trend Analysis
 
 ### Regional Analysis
-- Region-wise Sales
-- State-wise Performance
+1) Region-wise Sales
+2) State-wise Performance
 
 ### Interactive Features
-- Dynamic Filters
-- Slicers
-- Drill-down Analysis
-- Cross Filtering
+1) Dynamic Filters
+2) Slicers
+3) Drill-down Analysis
+4) Cross Filtering
 
 ---
 
-## 📊 Key Insights
+##  Key Insights
 
-- Identified top-performing product categories.
-- Analyzed sales trends across different regions.
-- Compared profit contribution among product segments.
-- Tracked overall business performance using KPI indicators.
+1) Identified top-performing product categories.
+2) Analyzed sales trends across different regions.
+3) Compared profit contribution among product segments.
+4) Tracked overall business performance using KPI indicators.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ├── Dataset
 │ └── Sales_Data.xlsx
 
 ├── Dashboard
-│ └── Retail_Sales_Dashboard.pbix
+│ └── Ecommerce_Sales_Dashboard.pbix
 
 ├── Screenshots
 │ └── Dashboard_Overview.png
@@ -87,31 +87,31 @@ The objective of this project is to transform raw sales data into meaningful bus
 
 ---
 
-## 🚀 Skills Demonstrated
+##  Skills Demonstrated
 
-- Data Cleaning
-- Data Transformation
-- Data Modeling
-- DAX Calculations
-- Dashboard Design
-- Business Intelligence
-- Data Visualization
-
----
-
-## 📷 Dashboard Preview
-
-(Add dashboard screenshot here)
+1) Data Cleaning
+2) Data Transformation
+3) Data Modeling
+4) DAX Calculations
+5) Dashboard Design
+6) Business Intelligence
+7) Data Visualization
 
 ---
 
-## 👩‍💻 Author
+##  Dashboard Preview
+
+<img width="909" height="505" alt="image" src="https://github.com/user-attachments/assets/2588e008-447e-486d-a104-3806dedc36cd" />
+
+
+---
+
+##  Author
 
 Shraddha Soni
 
-Data Analyst | Power BI Developer | SQL Enthusiast
+Data Analyst | Power BI Developer | Oracle SQL
 
-LinkedIn: (Add LinkedIn Profile Link)
-
-GitHub: (Add GitHub Profile Link)
+LinkedIn: (https://www.linkedin.com/in/shraddhasoni29)
+GitHub: (https://github.com/soni2904)
 
